@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nordic-dark: #0f0f12;
+  --color-nordic-card: #1a1c23;
+  --color-nordic-text: #e8e6e1;
+  --color-nordic-text-secondary: #8a8a8a;
+  --color-nordic-gray: #2d2f36;
+  --color-nordic-gray-light: #3d4048;
+  --color-nordic-red: #8b3a3a;
+  --color-nordic-red-dark: #6b2c2c;
+  --color-runic-gold: #c9a03d;
+  --color-runic-gold-dark: #a07e2f;
+  --color-runic-gold-light: #d9b45a;
+  
+  --shadow-glow: 0 0 15px rgba(201, 160, 61, 0.4);
+  --shadow-glow-strong: 0 0 25px rgba(201, 160, 61, 0.6);
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #0f0f12 0%, #1a1c23 100%);
+    color: #e8e6e1;
+    min-height: 100vh;
+  }
+}
